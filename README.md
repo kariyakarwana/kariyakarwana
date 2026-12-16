@@ -347,13 +347,41 @@ A Systematic Review of Security and Performance**
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kariyakarwana&show_icons=true&bg_color=020617&title_color=00ff9c&text_color=cbd5e1&icon_color=00d9ff&border_color=00ff9c&include_all_commits=true&rank_icon=github" />
+<img
+  height="195"
+  width="49%"
+  alt="GitHub Engineering Statistics"
+  src="https://github-readme-stats.vercel.app/api?username=kariyakarwana&show_icons=true&theme=transparent&bg_color=020617&title_color=00FF9C&text_color=CBD5E1&icon_color=00D9FF&border_color=00FF9C&include_all_commits=true&rank_icon=github"
+/>
 
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=kariyakarwana&background=020617&border=00FF9C&stroke=00FF9C&ring=00FF9C&fire=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF9C&sideLabels=00D9FF&dates=94A3B8" />
+<img
+  height="195"
+  width="49%"
+  alt="GitHub Most Used Languages"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=kariyakarwana&layout=compact&bg_color=020617&title_color=00FF9C&text_color=CBD5E1&border_color=00FF9C&langs_count=8"
+/>
 
-<br/>
+<br/><br/>
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kariyakarwana&layout=compact&bg_color=020617&title_color=00ff9c&text_color=cbd5e1&border_color=00ff9c&langs_count=10" />
+<img
+  width="75%"
+  alt="GitHub Contribution Streak"
+  src="https://streak-stats.demolab.com/?user=kariyakarwana&background=020617&border=00FF9C&stroke=00FF9C&ring=00FF9C&fire=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF9C&sideLabels=00D9FF&dates=94A3B8"
+/>
+
+</div>
+
+<!-- ==================== ACTIVITY ==================== -->
+
+## `> monitor --github-activity`
+
+<div align="center">
+
+<img
+  width="100%"
+  alt="GitHub Contribution Activity Graph"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=kariyakarwana&bg_color=020617&color=00FF9C&line=00D9FF&point=FFFFFF&area=true&area_color=064E3B&hide_border=true"
+/>
 
 </div>
 
