@@ -348,16 +348,14 @@ A Systematic Review of Security and Performance**
 <div align="center">
 
 <img
-  height="195"
-  width="49%"
+  width="48%"
   alt="GitHub Engineering Statistics"
-  src="https://github-readme-stats.vercel.app/api?username=kariyakarwana&show_icons=true&theme=transparent&bg_color=020617&title_color=00FF9C&text_color=CBD5E1&icon_color=00D9FF&border_color=00FF9C&include_all_commits=true&rank_icon=github"
+  src="https://github-readme-stats.vercel.app/api?username=kariyakarwana&show_icons=true&bg_color=020617&title_color=00FF9C&text_color=CBD5E1&icon_color=00D9FF&border_color=00FF9C&include_all_commits=true&rank_icon=github"
 />
 
 <img
-  height="195"
-  width="49%"
-  alt="GitHub Most Used Languages"
+  width="48%"
+  alt="Most Used Programming Languages"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=kariyakarwana&layout=compact&bg_color=020617&title_color=00FF9C&text_color=CBD5E1&border_color=00FF9C&langs_count=8"
 />
 
@@ -366,7 +364,7 @@ A Systematic Review of Security and Performance**
 <img
   width="75%"
   alt="GitHub Contribution Streak"
-  src="https://streak-stats.demolab.com/?user=kariyakarwana&background=020617&border=00FF9C&stroke=00FF9C&ring=00FF9C&fire=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF9C&sideLabels=00D9FF&dates=94A3B8"
+  src="https://streak-stats.demolab.com/?user=kariyakarwana&theme=dark&background=020617&border=00FF9C&stroke=00FF9C&ring=00FF9C&fire=00D9FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF9C&sideLabels=00D9FF&dates=94A3B8"
 />
 
 </div>
@@ -379,19 +377,9 @@ A Systematic Review of Security and Performance**
 
 <img
   width="100%"
-  alt="GitHub Contribution Activity Graph"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=kariyakarwana&bg_color=020617&color=00FF9C&line=00D9FF&point=FFFFFF&area=true&area_color=064E3B&hide_border=true"
+  alt="GitHub Engineering Activity Graph"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kariyakarwana&bg_color=020617&color=00FF9C&title_color=00FF9C&line=00D9FF&point=FFFFFF&area=true&area_color=064E3B&hide_border=false&border_color=00FF9C&radius=10&height=300&days=31&custom_title=Engineering%20Activity%20Monitor"
 />
-
-</div>
-
-<!-- ==================== ACTIVITY ==================== -->
-
-## `> monitor --github-activity`
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kariyakarwana&bg_color=020617&color=00ff9c&line=00d9ff&point=ffffff&area=true&area_color=064e3b&hide_border=true" />
 
 </div>
 
@@ -402,10 +390,29 @@ A Systematic Review of Security and Performance**
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kariyakarwana/kariyakarwana/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kariyakarwana/kariyakarwana/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Animation" src="https://raw.githubusercontent.com/kariyakarwana/kariyakarwana/output/github-contribution-grid-snake-dark.svg" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/kariyakarwana/kariyakarwana/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/kariyakarwana/kariyakarwana/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/kariyakarwana/kariyakarwana/output/github-contribution-grid-snake-dark.svg"
+  />
 </picture>
+
+</div>
+
+<div align="center">
+
+```text
+[+] Contribution monitoring enabled
+[+] Engineering activity tracking enabled
+[+] Continuous development in progress
+```
 
 </div>
 
