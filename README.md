@@ -29,7 +29,7 @@ identity:
 
 professional:
   current_role: Software Engineering Intern
-  organization: Connex Codeworks
+  organization: NxCodeWorks
   domains:
     - Software Engineering
     - DevOps Engineering
